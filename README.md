@@ -1,4 +1,4 @@
-# Build a fictional services agreement page
+# Contract automation: review an agreement and download the PDF
 
 [Contract automation](https://noca.ai/solutions/contract-automation/) is the Noca solution this demo belongs to. This repository holds a short prompt for a public page with fictional data. It does not connect to a live system.
 
