@@ -1,0 +1,1 @@
+Create a public contract page. Prefill a services agreement between Northwind Labs and Harbor Analytics GmbH, dated 27 November 2026. Show a legal review status, a signature line, and a Download button for the PDF. No login and no CRM.

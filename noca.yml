@@ -1,0 +1,50 @@
+repo: contract-automation-demo
+title: Build a fictional services agreement page
+github: https://github.com/diom-noca/contract-automation-demo
+pages: https://diom-noca.github.io/contract-automation-demo/
+one_liner: A prompt builds a public services agreement between Northwind Labs and Harbor Analytics GmbH, with a legal review status and a PDF download. It does not connect to a CRM.
+product: Contract automation
+product_url: https://noca.ai/solutions/contract-automation/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=contract-automation-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=contract-automation-demo
+sample_href:
+topics:
+  - contract-automation
+  - agreements
+  - e-signature
+  - no-code
+  - document-generation
+related:
+  products:
+    - name: Contract automation
+      url: https://noca.ai/solutions/contract-automation/
+    - name: E-Signature
+      url: https://noca.ai/e-signature/
+    - name: Document Generation
+      url: https://noca.ai/document-generation/
+    - name: AI Form Builder
+      url: https://noca.ai/ai-form-builder/
+  solution:
+    name: Contract automation
+    url: https://noca.ai/solutions/contract-automation/
+  customer:
+    name: All customer stories
+    url: https://noca.ai/customers/
+  comparison:
+    name: Noca vs DocuSign
+    url: https://noca.ai/compare/noca-vs-docusign/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live CRM?
+    a: No. Harbor Analytics GmbH, Northwind Labs, and Maya Cohen are fictional. Do not add a live CRM connection to this sample.
+  - q: What should happen when the legal review status changes?
+    a: The page should download an updated agreement PDF. A dialog with only Done is not enough for this demo.
+  - q: Can I run this from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server, once a real connection exists. Do not paste a workspace URL into this repo.
+  - q: Why is there no local script?
+    a: A local script would not show the Noca solution. The published page is the demo.
+  - q: How is this different from the e-signature demo?
+    a: The e-signature demo is a mutual NDA page. This demo is a services agreement, with a legal review status before the signature line.
