@@ -2,6 +2,7 @@
 
 A prompt builds a public services agreement between Northwind Labs and Harbor Analytics GmbH, with a legal review status and a PDF download. It does not connect to a CRM.
 
+Live demo: https://app.noca.ai/s/jHXPSUE
 Product: https://noca.ai/solutions/contract-automation/
 Source: https://github.com/diom-noca/contract-automation-demo
 Organization: https://noca.ai/llms.txt
